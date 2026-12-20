@@ -18,7 +18,7 @@ export function Footer() {
       as="footer"
       tone="noir"
       relief="contours"
-      className="mt-2 grid gap-x-12 gap-y-8.5 px-5.5 py-9.5 md:mt-3 md:grid-cols-[1.2fr_1fr_1fr] md:px-12 md:py-15"
+      className="mt-2 grid gap-x-12 gap-y-7 px-5.5 py-8 md:mt-3 md:grid-cols-[2fr_1fr_1fr] md:px-12 md:py-10"
     >
       <div>
         <img
@@ -29,20 +29,20 @@ export function Footer() {
         <p className="mt-4.5 max-w-[30ch]">
           Conseil en gestion de patrimoine, à Toulouse et partout en France.
         </p>
+        <LegalNotice>
+          Théo Maynadier EI – Conseiller en investissements financiers (CIF), membre n° E011133 de
+          l'ANACOFI-CIF, association agréée par l'Autorité des marchés financiers. Mandataire
+          d'intermédiaire en opérations de banque et en services de paiement, intermédiaire en
+          assurance. Inscrit à l'ORIAS sous le n° 22004131 (
+          <InlineLink to="https://www.orias.fr">www.orias.fr</InlineLink>). Sous le contrôle de
+          l'Autorité de contrôle prudentiel et de résolution (ACPR), 4 place de Budapest, CS 92459,
+          75436 Paris Cedex 09. Garantie financière et assurance responsabilité civile
+          professionnelle conformes au Code des assurances. Immatriculé au RSAC de Toulouse sous le
+          n° 909 071 185. Siège : 7 impasse des Horticulteurs, 31200 Toulouse.
+        </LegalNotice>
       </div>
       <FooterColumn title="Le cabinet" links={NAVIGATION} />
       <FooterColumn title="Me joindre" links={CONTACT_LINKS} />
-      <LegalNotice>
-        Théo Maynadier EI – Conseiller en investissements financiers (CIF), membre n° E011133 de
-        l'ANACOFI-CIF, association agréée par l'Autorité des marchés financiers. Mandataire
-        d'intermédiaire en opérations de banque et en services de paiement, intermédiaire en
-        assurance. Inscrit à l'ORIAS sous le n° 22004131 (
-        <InlineLink to="https://www.orias.fr">www.orias.fr</InlineLink>). Sous le contrôle de
-        l'Autorité de contrôle prudentiel et de résolution (ACPR), 4 place de Budapest, CS 92459,
-        75436 Paris Cedex 09. Garantie financière et assurance responsabilité civile professionnelle
-        conformes au Code des assurances. Immatriculé au RSAC de Toulouse sous le n° 909 071 185.
-        Siège : 7 impasse des Horticulteurs, 31200 Toulouse.
-      </LegalNotice>
     </Block>
   );
 }
@@ -71,5 +71,5 @@ function FooterColumn({ title, links }: FooterColumnProps) {
 
 /** Mentions réglementaires, à garder mot pour mot. */
 function LegalNotice({ children }: { children: ReactNode }) {
-  return <p className="col-span-full max-w-[110ch] text-[14px] leading-[1.55]">{children}</p>;
+  return <p className="mt-4 text-[11px] leading-[1.4] font-light">{children}</p>;
 }
