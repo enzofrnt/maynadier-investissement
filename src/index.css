@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+
+/* L'identité du cabinet. Changer une couleur ou une police ici la change partout. */
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-md: 901px;
+  --breakpoint-lg: 1181px;
+  --breakpoint-xl: 1321px;
+
+  --color-*: initial;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-petrole: #1f3b45;
+  --color-noir: #101d22;
+  --color-cuivre: #d1936f;
+  --color-brun: #8a5638;
+  --color-gris: #ecf0f1;
+  --color-fond: #fbfcfc;
+  --color-petrole-doux: color-mix(in srgb, #1f3b45 18%, #fff);
+  --color-petrole-pale: color-mix(in srgb, #1f3b45 25%, #fff);
+  --color-petrole-carton: color-mix(in srgb, #1f3b45 45%, #fff);
+  --color-petrole-moyen: color-mix(in srgb, #1f3b45 50%, #fff);
+  --color-petrole-onglet: color-mix(in srgb, #1f3b45 80%, #fff);
+  --color-petrole-survol: color-mix(in srgb, #1f3b45 86%, #fff);
+  --color-cuivre-survol: color-mix(in srgb, #d1936f 82%, #fff);
+  --color-noir-survol: color-mix(in srgb, #101d22 84%, #fff);
+
+  --font-titre: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif;
+  --font-texte: 'Trebuchet MS', Trebuchet, Verdana, sans-serif;
+
+  --text-grand: clamp(34px, 4.5vw, 58px);
+  --text-moyen: clamp(30px, 3.6vw, 46px);
+  --text-petit: clamp(28px, 3vw, 40px);
+
+  --radius-bloc: 30px;
+  --radius-carte: 24px;
+  --radius-panneau: 22px;
+  --radius-photo: 15px;
+
+  --shadow-tirage: 0 24px 46px -24px rgb(0 0 0 / 0.55);
+  --ease-souple: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 16px;
+    scrollbar-color: var(--color-petrole) var(--color-gris);
+  }
+
+  body {
+    @apply bg-fond p-2 font-texte text-[16px] leading-[1.55] text-noir md:p-3 md:text-[17px];
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-titre leading-[1.05] font-medium tracking-[-0.025em] text-balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  ::selection {
+    @apply bg-cuivre text-noir;
+  }
+
+  /* Un bloc sombre change la couleur du contour en redéfinissant --contour */
+  :focus-visible {
+    outline: 3px solid var(--contour, var(--color-petrole));
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    * {
+      transition: none !important;
+    }
+  }
+}
+
+/* Le point d'interrogation du crédit, sur la page d'accueil */
+@utility bg-hachures {
+  background: repeating-linear-gradient(
+    -45deg,
+    color-mix(in srgb, var(--color-petrole) 26%, #fff) 0 5px,
+    #fff 5px 12px
+  );
+}
+
+@utility sans-ascenseur {
+  scrollbar-width: none;
+}

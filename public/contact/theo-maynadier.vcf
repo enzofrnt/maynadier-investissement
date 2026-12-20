@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Maynadier;Théo;;;
+FN;CHARSET=UTF-8:Théo Maynadier
+ORG;CHARSET=UTF-8:MAYNADIER Patrimoine
+TITLE;CHARSET=UTF-8:Conseiller en gestion de patrimoine
+TEL;TYPE=CELL:+33675892691
+EMAIL;TYPE=WORK:theo@maynadier.fr
+URL:https://maynadier.fr
+END:VCARD
