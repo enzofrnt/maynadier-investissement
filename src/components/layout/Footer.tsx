@@ -40,6 +40,9 @@ export function Footer() {
           professionnelle conformes au Code des assurances. Immatriculé au RSAC de Toulouse sous le
           n° 909 071 185. Siège : 7 impasse des Horticulteurs, 31200 Toulouse.
         </LegalNotice>
+        <p className="mt-2 text-[11px] leading-[1.4] font-light text-white/65">
+          Développé par <InlineLink to="https://github.com/enzofrnt">Enzo Fournet</InlineLink>
+        </p>
       </div>
       <FooterColumn title="Le cabinet" links={NAVIGATION} />
       <FooterColumn title="Me joindre" links={CONTACT_LINKS} />

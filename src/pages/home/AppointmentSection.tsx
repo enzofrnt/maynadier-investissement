@@ -45,8 +45,7 @@ export function AppointmentSection() {
   return (
     <Block
       id="rdv"
-      tone="petrole"
-      relief="monogram"
+      relief="valleys"
       className="mt-14 grid grid-cols-[minmax(0,1fr)] md:grid-cols-[1fr_1.05fr]"
     >
       <div className="px-5 pt-10 pb-8.5 md:px-12 md:pt-17 md:pb-16">
